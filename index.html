@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard Mahasiswa</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="parent">
+    <div class="div1">
+            <h1 class="title">Royal Dashbord</h1>
+            <input type="search" class="search-bar" placeholder="Cari kelas, dokumen, aktifitas...">
+    </div>
+
+    <div class="div2">
+        <nav class="sidebar">
+            <ul>
+                <li><a href="#" class="nav-item" onclick="home(); return false;">Home</a></li> 
+                <li><a href="#" class="nav-item" onclick="mahasiswa(); return false;">Mahasiswa</a></li> 
+                <li><a href="#" class="nav-item" onclick="kelas(); return false;">Kelas</a></li> 
+                <li><a href="#" class="nav-item" onclick="aktifitas(); return false;">Aktivitas</a></li>
+                <li><a href="#" class="nav-item" onclick="statistik(); return false;">Statistik</a></li>
+                <li><a href="#" class="nav-item" onclick="dokumen(); return false;">Dokumen</a></li>
+                <li><a href="#" class="nav-item" id="settings">Settings</a></li>
+                <li><a href="#" class="nav-item" id="sign out">Sign Out</a></li>
+            </ul>
+        </nav>
+    </div>
+
+    <div class="div3" id="banner-section">
+            <div class="banner-container">
+                <div class="text-content">
+                    <h1 id="banner-nama">Selamat Datang, Nama Mahasiswa</h1>
+                        <h2 id="banner-kelas"></h2>
+                            <p>Kamu memiliki Statistik, 3 Progres Kelas, 4 Aktifitas Selanjutnya dan 3 Lampiran <br>Dokumen yang ada pada aplikasi ini.</p>
+    </div>
+        <div id="profile-pic">
+    </div>
+    </div>
+    </div>
+
+    <div class="div4">
+        <div class="chart-container">
+            <h4 class="statistik">Statistik Mahasiswa</h4>
+            <img class="chart" src="Chart.svg" alt="">
+        </div>
+    </div>
+
+<div class="div5">
+        <h4 class="progreskelas">Progres Kelas</h4>
+            <ul class="course-list">
+                <li class="course-card">
+                    <span class="course-name">Matakuliah A</span>
+                    <span class="registrant-count">78 Pendaftar</span>
+                </li>
+            
+                <li class="course-card">
+                    <span class="course-name">Matakuliah B</span>
+                    <span class="registrant-count">30 Pendaftar</span>
+                </li>
+            
+                <li class="course-card">
+                    <span class="course-name">Matakuliah C</span>
+                    <span class="registrant-count">40 Pendaftar</span>
+                </li>
+            
+                <li class="course-card">
+                    <span class="course-name">Matakuliah D</span>
+                    <span class="registrant-count">10 Pendaftar</span>
+                </li>
+            </ul>
+    </div>
+
+    <div class="div6">
+<h4 class="aktivitasselanjutnya">Aktifitas Selanjutnya</h4>
+            <ul class="course-list">
+                <li class="course-card">
+                    <span class="course-name">Perkuliahan Daring 1</span>
+                    <span class="registrant-count">Senin, 18 Januari 2025</span>
+                </li>
+            
+                <li class="course-card">
+                    <span class="course-name">Perkuliahan Daring 2</span>
+                    <span class="registrant-count">Selasa, 18 Februari 2025</span>
+                </li>
+            
+                <li class="course-card">
+                    <span class="course-name">Perkuliahan Daring 3</span>
+                    <span class="registrant-count">Rabu, 18 Maret 2025</span>
+                </li>
+            
+                <li class="course-card">
+                    <span class="course-name">Perkuliahan Daring 4</span>
+                    <span class="registrant-count">Kamis, 18 April 2025</span>
+                </li>
+            </ul>
+    </div>
+    <div class="div7">
+        <h4 id="lampiran">Lampiran</h4>
+            <ul class="dokumen-list">
+                <li class="dokumen-item">
+                    <div class="dokumen-info">
+                    <strong>Lampiran Dokumen 1 -</strong>
+                    <span class="matkul">Matakuliah A | Tugas Bersama Perkuliahan Daring   | </span>
+                </div>
+                <a href="#" class="dokumen-link">Lihat Dokumen</a>
+            </li>
+            
+            <li class="dokumen-item">
+                <div class="dokumen-info">
+                    <strong>Lampiran Dokumen 2 -</strong>
+                    <span class="matkul">Matakuliah B | Tugas Bersama Perkuliahan Daring   | </span>
+                </div>
+                <a href="#" class="dokumen-link">Lihat Dokumen</a>
+            </li>
+            
+            <li class="dokumen-item">
+                <div class="dokumen-info">
+                    <strong>Lampiran Dokumen 3 -</strong>
+                    <span class="matkul">Matakuliah C | Tugas Bersama Perkuliahan Daring   | </span>
+                </div>
+                <a href="#" class="dokumen-link">Lihat Dokumen</a>
+            </li>
+        </ul>
+    </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
